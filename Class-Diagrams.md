@@ -1,0 +1,1 @@
+The following class diagrams will illustrate how we plan on implementing our system:
