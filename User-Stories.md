@@ -1,5 +1,5 @@
 | Actor      | Category | Requirement |
-| :--------------- | :---------- | :----------- |
+| :------------------- | :---------- | :----------- |
 | The User   | Must        | Be able to move a checker piece in a legal move. |
 | The System | Must        | Only put checkers on the Black tiles. |
 | The System | Must        | Have white start first always. |
