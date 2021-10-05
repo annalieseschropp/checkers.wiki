@@ -1,7 +1,7 @@
 ### Wiki Table of Contents
 1. Class Diagrams
 2. Product Vision
-3. User Stories
+3. User Requirements
 
 ### Navigating the Repository 
 * You will find tickets and milestone information under the **Issues** tab.
