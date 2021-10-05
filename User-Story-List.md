@@ -102,7 +102,7 @@ Those move times are enforced in the game, and missing a move will result in a r
 * As a user, I want to make legal checkers moves so that I can play a complete game of checkers.
 
 #### Acceptance Criteria
-* (See “[Move View](move-view)”) Clicking on a symbol representing a possible move for the current piece, the piece performs that move. Performing the move includes:
+* (See “[Move View](#move-view)”) Clicking on a symbol representing a possible move for the current piece, the piece performs that move. Performing the move includes:
     * Moving the selected piece to the selected square
     * Removing any captured pieces
     * Changing a non-king to a king upon reaching the end of the board
