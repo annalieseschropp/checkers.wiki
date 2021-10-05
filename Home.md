@@ -6,5 +6,7 @@ Table of Contents
 3. User Stories
 
 You will find tickets and milestone information under the Issues tab.
+
 You will find sprint information under the Projects tab.
+
 You will find pull request information in the Pull Request tab.
