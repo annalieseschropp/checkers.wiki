@@ -1,7 +1,9 @@
 ### Wiki Table of Contents
 1. Class Diagrams
 2. Product Vision
-3. User Requirements
+3. Sprint 1 Planning
+4. User Requirements
+5. User Story List
 
 ### Navigating the Repository 
 * You will find tickets and milestone information under the **Issues** tab.
