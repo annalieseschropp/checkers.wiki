@@ -23,7 +23,7 @@
 #### *Static Class - Legal Move Class
 * Generate list of legal moves
     * Input: (BoardState, Position) 
-    * Output: (<start vector>, <end vectors>)
+    * Output: (start vector, end vectors)
 
 * Sound
 * Menus
