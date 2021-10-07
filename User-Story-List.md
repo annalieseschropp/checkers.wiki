@@ -38,7 +38,106 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 7 hours
+
+### 1.1 Menu Screen
+
+#### Persona and Action
+
+* As a user I would like to view a menu screen containing a list of options, so that I can select one and be directed accordingly.
+
+#### Acceptance Criteria 
+
+* The menu and its options are displayed.
+* The options are selectable and will move to a different screen.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.2 One Player
+
+#### Persona and Action
+
+* As a user I would like to select the One Player option, so that I can play against an AI.
+
+#### Acceptance Criteria 
+
+* On click, a new game against an AI is displayed.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.3 Two Player
+
+#### Persona and Action
+
+* As a user I would like to select the Two Plater option, so that I can play against my friends locally.
+
+#### Acceptance Criteria 
+
+* On click, a new game against my friend will be displayed.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.4 Settings
+
+#### Persona and Action
+
+* As a user I would like to select the Settings, so that I can see a list of settings that can be adjusted according to my preferences.
+
+#### Acceptance Criteria 
+
+* On click, the settings screen is displayed.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.5 Scoreboard
+
+#### Persona and Action
+
+* As a user I would like to select the Scoreboard, so that I can see a list of wins against my friends.
+
+#### Acceptance Criteria 
+
+* On click, the scoreboard screen is displayed.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.6 Credits
+
+#### Persona and Action
+
+* As a user I would like to select the Credits, so that I can view the names of the developers who worked tirelessly to make this game.
+
+#### Acceptance Criteria 
+
+* On click, the credit screen is displayed.
+
+#### Time Estimate
+
+* 1 hour
+
+### 1.7 Exiting
+
+#### Persona and Action
+
+* As a user I would like to select the Exit button, so that I can cease playing the game.
+
+#### Acceptance Criteria 
+
+* On click, the game stops running and the user is returned to their home screen.
+
+#### Time Estimate
+
+* 1 hour
 
 ***
 
@@ -303,21 +402,37 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 4 hours
 
-###  6. 
+###  6.1 Move to Selected Space
 
 #### Personal and Action
 
-* 
+* As a user, I would like to move to a selected space on click, so that I can move my pieces into a better position.
 
 #### Acceptance Criteria
 
-* 
+* On click, the user's piece will move to the highlighted space.
 
 #### Time Estimates
 
-* 
+* 2 hours
+
+###  6.2 Move to Capture Space
+
+#### Personal and Action
+
+* As a user, I would like to move to a selected space on click that will capture my opponent's piece, so that my opponent loses material.
+
+#### Acceptance Criteria
+
+* On click, the user's piece will move to the space behind the opponent's captured piece.
+* The opponent's captured piece will disappear from the board view.
+* The counter will update to indicate a piece has been captured.
+
+#### Time Estimates
+
+* 2 hours
 
 ***
 
