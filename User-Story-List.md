@@ -450,9 +450,26 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 5 hours with testing
 
 ***
+
+### 7.1 Menu location and core Usability
+### Persona and Action
+•	As a user I would like the option on the end screen to restart the game or go to the main menu
+### Acceptance Criteria
+•	The menu will appear over the game board like a popup, and will have two usable buttons on the bottom of the board that will allow the user to restart the game (With the same settings) or return to the home screen.
+•	It only appears when the users choose to quit the game or one player wins
+### Time Estimates
+•	3 hours
+### 7.2 Game Statistics
+### Persona and Action
+•	As a user I would like to see key statistics about the game that was just played such as the players involved, who one (color), the time it took, and the score for both players
+### Acceptance Criteria
+•	The final screen includes a banner with who one, the scores, names of players, and the time the game took. This will not be editable by the user and is just a visual aid. 
+### Time Estimates
+•	1 hour
+
 
 ### <a name="manual-end">8. 2P Mode: Manually End Game</a>
 
