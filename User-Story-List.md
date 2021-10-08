@@ -1,4 +1,4 @@
-For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#move-making).
+For Milestone 1, we will be implementing [1](#menu), [4](#board), and starting [5](#move-view), [6](#move-making).
 
 ### Table of Contents
 
@@ -38,7 +38,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* 7 hours
+* 7 hours + 1 hour for testing
 
 ### 1.1 Menu Screen
 
@@ -92,6 +92,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 #### Acceptance Criteria 
 
 * On click, the settings screen is displayed.
+* See [Settings](#settings) for more details.
 
 #### Time Estimate
 
@@ -106,6 +107,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 #### Acceptance Criteria 
 
 * On click, the scoreboard screen is displayed.
+* See [Records](#records) for more details.
 
 #### Time Estimate
 
@@ -154,7 +156,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 2 hours + 0.5 hours for testing
 
 ***
 
@@ -171,7 +173,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 2 hours + 0.5 hours for testing
 
 ***
 
@@ -191,7 +193,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* 7 hours
+* 7 hours + 2 hours of testing
 
 ### 4.1 Board Display
 
@@ -272,7 +274,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* 15 hours
+* 15 hours + 3 hours for testing
 
 ###  5.1 Basic Move
 
@@ -450,28 +452,40 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* 5 hours with testing
+* 4 hours + 1 hour for testing
+
+### 7.1 Menu location and core Usability
+
+#### Persona and Action
+
+* As a user I would like the option on the end screen to restart the game or go to the main menu
+
+#### Acceptance Criteria
+
+* The menu will appear over the game board like a popup, and will have two usable buttons on the bottom of the board that will allow the user to restart the game (With the same settings) or return to the home screen.
+* It only appears when the users choose to quit the game or one player wins
+
+#### Time Estimates
+
+* 3 hours
+
+### 7.2 Game Statistics
+
+#### Persona and Action
+
+* As a user I would like to see key statistics about the game that was just played such as the players involved, who one (color), the time it took, and the score for both players
+
+#### Acceptance Criteria
+
+* The final screen includes a banner with who one, the scores, names of players, and the time the game took. This will not be editable by the user and is just a visual aid. 
+
+#### Time Estimates
+
+* 1 hour
 
 ***
 
-### 7.1 Menu location and core Usability
-### Persona and Action
-•	As a user I would like the option on the end screen to restart the game or go to the main menu
-### Acceptance Criteria
-•	The menu will appear over the game board like a popup, and will have two usable buttons on the bottom of the board that will allow the user to restart the game (With the same settings) or return to the home screen.
-•	It only appears when the users choose to quit the game or one player wins
-### Time Estimates
-•	3 hours
-### 7.2 Game Statistics
-### Persona and Action
-•	As a user I would like to see key statistics about the game that was just played such as the players involved, who one (color), the time it took, and the score for both players
-### Acceptance Criteria
-•	The final screen includes a banner with who one, the scores, names of players, and the time the game took. This will not be editable by the user and is just a visual aid. 
-### Time Estimates
-•	1 hour
-
-
-### <a name="manual-end">8. 2P Mode: Manually End Game</a>
+### <a name="manual-end">8. 2P Mode: Manually End Game</a> 
 
 #### Persona and Action
 
@@ -482,11 +496,10 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 * During an ongoing game (and not afterwards) there is an option on the “Board View” screen to end the game.
 * Clicking the button brings up the “Summary Screen”, displaying a special indicating that the game was aborted.
 * The player should still have the option to start another game or return to the title screen.
-* The player should have the option to change the settings (i.e. music/sound) from this screen (See ‘[Settings](#settings)’).
 
 #### Time Estimate
 
-* TBD
+* 2 hours + 1 hour for testing
 
 ***
 
@@ -502,14 +515,60 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 * The Screen displays the following:
   * A leaderboard with the names of players and their number of wins/losses
   * A list of games played, including:
-  * Date played
-  * Players and their sides
-  * The result of the game
+    * Date played
+    * Players and their sides
+    * The result of the game
   * The records update every time a game is completed.
 
 #### Time Estimate
 
-* TBD
+* 6 hours + 3 hours of testing
+
+### 9.1 Leaderboard Display
+
+#### Persona and Action
+
+* As a user, I want to see records of scores, so that I can keep track of my progress.
+
+#### Acceptance Criteria
+
+* A leaderboard screen displays with the names of the players and their number of wins/loses
+
+#### Time Estimate
+
+* 2 hours
+
+### 9.2 Game History Display
+
+#### Persona and Action
+
+* As a user, I want to see records of previous games, so that I can keep track of who won which games.
+
+#### Acceptance Criteria
+
+* A list of games played including the following information
+  * Date played
+  * Players and their colours
+  * Who won
+
+#### Time Estimate
+
+* 2 hours
+
+### 9.3 Update Leaderboard on Game End
+
+#### Persona and Action
+
+* As a user, I want to see the most up to date records of previous games and scores, so that I can keep track of my progress.
+
+#### Acceptance Criteria
+
+* When a game ends, insert another record into the leaderboard history table/db.
+* When the user navigates to the leaderboard again, the new record will be displayed in addition to the previous records.
+
+#### Time Estimate
+
+* 2 hours
 
 ***
 
@@ -530,7 +589,7 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 
 #### Time Estimate
 
-* TBD
+* 4 hours + 1 hour for testing
 
 ***
 
@@ -552,6 +611,91 @@ For Milestone 1, we will be implementing [4](#board), [5](#move-view), and [6](#
 #### Time Estimate
 
 * TBD
+
+### 11.1 Settings Display
+
+#### Persona and Action
+
+*  As a user, I would like to see all of my game settings within an organized screen and easy to use inputs, so that I know how I can adjust the settings to my liking quickly and easily.
+
+#### Acceptance Criteria
+
+* After the user navigates to this screen, various control inputs that have been clearly labelled will display 
+* Types of control inputs may include:
+  * Slider bars for sounds
+  * Timer input
+  * Toggle buttons (enable or disable timer)
+  * Buttons
+
+#### Time Estimate
+
+* 2 hours
+
+### 11.2 Timer Control
+
+#### Persona and Action
+
+*  As a user, I want to change the amount of time available for each turn, so that I can create more challenge within the game.
+
+#### Acceptance Criteria
+
+*  A toggle button to enable or disable the timer feature.
+* If toggle button enabled then a timer input to easily select the minutes/seconds for each turn is available.
+* If toggle button disabled, the timer input is also disabled but visually represented to the user.
+* The default time when the toggle button is enabled is 1 minute.
+
+#### Time Estimate
+
+* 1 hour
+
+### 11.3 Music Volume Control
+
+#### Persona and Action
+
+*  As a user, I want to change the volume of the music, so that I can make it as loud or as quiet as I want.
+
+#### Acceptance Criteria
+
+* A slider bar from 0 - 100 is displayed.
+* The user can click and drag to adjust the level.
+* The user can also enter in a specified value (i.e. 50) and the slider will adjust accordingly.
+* The default level is 100.
+
+#### Time Estimate
+
+* 1 hour
+
+### 11.4 SFX Volume Control
+
+#### Persona and Action
+
+*   As a user, I want to change the volume of the SFX, so that I can make it as loud or as quiet as I want.
+
+#### Acceptance Criteria
+
+*  A slider bar from 0 - 100 is displayed.
+* The user can click and drag to adjust the level.
+* The user can also enter in a specified value (i.e. 50) and the slider will adjust accordingly.
+* The default level is 100.
+
+#### Time Estimate
+
+* 1 hour
+
+### 11.5 Record Clear Control
+
+#### Persona and Action
+
+*  As a user, I would like to clear the leaderboard records and game history records, so that I can make room for new records to track my progress.
+
+#### Acceptance Criteria
+
+* A button is  displayed that says 'DELETE RECORDS'
+* On click, the table dedicated to storing the record data is cleared.
+
+#### Time Estimate
+
+* 2 hours
 
 ***
 
