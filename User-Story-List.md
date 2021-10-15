@@ -1,4 +1,4 @@
-For Milestone 1, we will be implementing [1](#menu), [4](#board), and starting [5](#move-view), [6](#move-making).
+For Milestone 1, we will be implementing [1](#menu), and [4](#board).
 
 ### Table of Contents
 
